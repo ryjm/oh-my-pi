@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed edit-tool block operations on Emacs Lisp files: `.el` paths now resolve top-level forms for `replace block`, `delete block`, and `insert after block` instead of reporting an unsupported-language block-resolution error.
+
 ## [15.12.3] - 2026-06-12
 
 ### Fixed

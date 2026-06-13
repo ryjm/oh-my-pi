@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Added Emacs Lisp (`.el`, `emacs-lisp`/`elisp`) support to native tree-sitter language inference, enabling astGrep/astEdit, summarizeCode, and blockRangeAt on Emacs Lisp source.
+
 ## [15.11.7] - 2026-06-12
 
 ### Added
